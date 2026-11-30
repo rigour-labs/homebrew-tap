@@ -1,8 +1,8 @@
 class Rigour < Formula
   desc "Rigour CLI quality gates for AI-generated code"
   homepage "https://github.com/rigour-labs/rigour"
-  url "https://registry.npmjs.org/@rigour-labs/cli/-/cli-7.0.14.tgz"
-  sha256 "4d5a00411495c7607ea83d2fa8396ff38f6edab4345851e69b54471399ce9bf7"
+  url "https://registry.npmjs.org/@rigour-labs/cli/-/cli-7.1.0.tgz"
+  sha256 "95e3d0f2061855da264e55ab0c127fde1a879b6828baade2d9342852bae612b9"
   license "MIT"
 
   depends_on "node"
